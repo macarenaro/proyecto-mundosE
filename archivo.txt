@@ -1,1 +1,2 @@
 Hola!
+Bienvenidos a la clase de git y github
