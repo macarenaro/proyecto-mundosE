@@ -1,2 +1,7 @@
 Hola!
-Bienvenidos a la clase de git y github
+Bienvenidos a la clase de git y github.
+
+
+
+
+Esto es una 3er version
