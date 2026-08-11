@@ -1,0 +1,3 @@
+git config --global init.defaultBranch main
+
+se recomienda que, de ahora en adelante, cambies el nombre de rama principal a main de tus repositorios. Esto asegurará la futura compatibilidad con otros programas de software
